@@ -14,6 +14,7 @@ The most awesome tools & resources to improve your poker game!
   - [Frameworks](#frameworks)
   - [Hand Equity Calculators](#hand-equity-calculators)
   - [Hand History Scraping and Browsing](#hand-history-scraping-and-browsing)
+  - [Table Management](#table-management)
   - [Trackers and HUDs](#trackers-and-huds)
 - [Poker Bots](#poker-bots)
   - [Bot Competitions and Challenges](#bot-competitions-and-challenges)
@@ -123,6 +124,10 @@ Host environments similar to online playing plateforms, often without gui. They 
   ![PLO][plo-badge]
   ![C# Language][csharp-badge]
   ![Open Source Love][open-source-badge]
+
+### Table Management
+
+- [QWE](https://qwe.tools/en) - Free Windows utility for arranging poker tables in grids and stacks across multiple monitors.
 
 ### Trackers and HUDs
 
